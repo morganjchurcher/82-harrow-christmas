@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:36:14.340201",
+  "updated_at": "2026-12-01T11:36:48.421969",
   "tables": {
     "users": [
       {
@@ -62,6 +62,18 @@
         "avatar_color": "#2980b9",
         "created_at": "2026-11-25T13:33:49.372719",
         "last_login_at": "2026-11-25T13:33:49.372719"
+      },
+      {
+        "id": 6,
+        "username": "chaz_da_goat",
+        "display_name": "Chaz",
+        "password_hash": "e12568db3f8f2a6cc766c64e26e057ca3795248bec46d727f1f98ec1f3a9fe6a",
+        "password_salt": "6211123e634c872b01ef6e93464fdb6b",
+        "role": "housemate",
+        "can_edit_dishes": 0,
+        "avatar_color": "#b7950b",
+        "created_at": "2026-12-01T11:36:48.246214",
+        "last_login_at": "2026-12-01T11:36:48.246214"
       }
     ],
     "sessions": [
@@ -99,6 +111,11 @@
         "token": "6ZyPSWTsnzy5cBHWgN7zbv6Hv7LrrDQgcBH-Q8xz9lg",
         "user_id": 4,
         "created_at": 1795720064
+      },
+      {
+        "token": "Esq9umLUYMdMWz2w4eOhnhXShm-UgZmRDztPl6LO3EU",
+        "user_id": 6,
+        "created_at": 1796125008
       }
     ],
     "dishes": [
