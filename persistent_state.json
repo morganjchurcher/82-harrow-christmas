@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:50:43.974682",
+  "updated_at": "2026-12-01T11:51:03.030765",
   "tables": {
     "users": [
       {
@@ -345,6 +345,26 @@
         "sort_order": 11,
         "created_by": 1,
         "created_at": "2026-12-01T11:50:43.967413",
+        "recipe_url": "",
+        "recipe_title": "",
+        "recipe_description": "",
+        "recipe_prep_time": "",
+        "recipe_cook_time": "",
+        "recipe_ingredients": "[]",
+        "recipe_image": "",
+        "recipe_added_by": "",
+        "recipe_servings": 4,
+        "recipe_custom_items": "[]"
+      },
+      {
+        "id": 13,
+        "title": "Table setup",
+        "category": "Table & Setup",
+        "notes": "",
+        "max_claims": 1,
+        "sort_order": 12,
+        "created_by": 1,
+        "created_at": "2026-12-01T11:51:03.023647",
         "recipe_url": "",
         "recipe_title": "",
         "recipe_description": "",
