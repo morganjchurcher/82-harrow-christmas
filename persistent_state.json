@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:38:58.458083",
+  "updated_at": "2026-12-01T11:42:36.886921",
   "tables": {
     "users": [
       {
@@ -386,6 +386,11 @@
         "user_id": 4,
         "choice": "gammon",
         "voted_at": "2026-11-26T19:08:01.596675"
+      },
+      {
+        "user_id": 6,
+        "choice": "gammon",
+        "voted_at": "2026-12-01T11:42:36.880268"
       }
     ],
     "drinks": [
