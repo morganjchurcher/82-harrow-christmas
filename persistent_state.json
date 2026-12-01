@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:46:29.231608",
+  "updated_at": "2026-12-01T11:47:10.884961",
   "tables": {
     "users": [
       {
@@ -509,8 +509,8 @@
     "drink_selections": [
       {
         "user_id": 1,
-        "drink_id": 1,
-        "selected_at": "2026-11-25T11:57:25.488691"
+        "drink_id": 5,
+        "selected_at": "2026-12-01T11:47:10.878417"
       },
       {
         "user_id": 2,
