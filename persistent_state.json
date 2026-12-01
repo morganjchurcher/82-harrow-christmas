@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:43:29.099967",
+  "updated_at": "2026-12-01T11:43:29.897444",
   "tables": {
     "users": [
       {
@@ -459,6 +459,15 @@
         "created_by": 3,
         "created_by_name": "C.C.O",
         "created_at": "2026-11-25T12:27:33.052179"
+      },
+      {
+        "id": 5,
+        "name": "white wine",
+        "emoji": "\ud83c\udf7e",
+        "notes": "",
+        "created_by": 6,
+        "created_by_name": "Chaz",
+        "created_at": "2026-12-01T11:43:29.892642"
       }
     ],
     "drink_selections": [
