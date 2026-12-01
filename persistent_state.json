@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:38:10.213346",
+  "updated_at": "2026-12-01T11:38:55.302465",
   "tables": {
     "users": [
       {
@@ -293,11 +293,11 @@
         "recipe_description": "Aunt Bessie\u2019s homemade Yorkshire pudding recipe: the secret to perfectly puffed-up puds, every time. Just pop these frozen Yorkshire puddings in your oven fo...",
         "recipe_prep_time": "Not listed",
         "recipe_cook_time": "Not listed",
-        "recipe_ingredients": "[]",
+        "recipe_ingredients": "[\"14 Yorkshire Puddings\"]",
         "recipe_image": "",
         "recipe_added_by": "Morgan",
-        "recipe_servings": 4,
-        "recipe_custom_items": "[]"
+        "recipe_servings": 7,
+        "recipe_custom_items": "[{\"ingredient\": \"Yorkshire Puddings\", \"original_text\": \"14 Yorkshire Puddings\", \"amount_for_7\": \"14\", \"estimated_cost_gbp\": 1.5}]"
       }
     ],
     "claims": [
