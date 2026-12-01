@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:48:08.132252",
+  "updated_at": "2026-12-01T11:48:12.415006",
   "tables": {
     "users": [
       {
@@ -562,11 +562,11 @@
       },
       {
         "canonical_key": "duck_goose_fat",
-        "store_tier": "budget",
+        "store_tier": "normal",
         "custom_name": "",
         "custom_amount": "",
         "custom_base_cost": null,
-        "updated_at": "2026-12-01T11:48:08.124567"
+        "updated_at": "2026-12-01T11:48:12.408073"
       },
       {
         "canonical_key": "pork_sausages",
