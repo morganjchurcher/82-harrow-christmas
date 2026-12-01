@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:46:13.775487",
+  "updated_at": "2026-12-01T11:46:19.643920",
   "tables": {
     "users": [
       {
@@ -325,16 +325,16 @@
         "sort_order": 10,
         "created_by": 1,
         "created_at": "2026-12-01T11:46:13.768158",
-        "recipe_url": "",
-        "recipe_title": "",
-        "recipe_description": "",
-        "recipe_prep_time": "",
-        "recipe_cook_time": "",
-        "recipe_ingredients": "[]",
-        "recipe_image": "",
-        "recipe_added_by": "",
-        "recipe_servings": 4,
-        "recipe_custom_items": "[]"
+        "recipe_url": "https://www.bbc.co.uk/food/recipes/traditional_honey-glazed_52289",
+        "recipe_title": "Honey-glazed gammon",
+        "recipe_description": "Of all our gammon recipes, this is a festive classic. The Hairy Bikers know a honey-roasted gammon joint is a must-have for a Christmas party! Each serving provides 327 kcal, 36g protein, 10g carbohydrates (of which 10g sugars), 15.5g fat (of which 5g saturates), 1.5g fibre and 4.9g salt.",
+        "recipe_prep_time": "30 mins",
+        "recipe_cook_time": "2 hrs",
+        "recipe_ingredients": "[\"2kg/4lb 8oz unsmoked boneless gammon joint, tied\", \"2 onions, halved\", \"2 carrots, unpeeled, cut into 5cm/2in pieces\", \"2 celery stalks, cut into 5cm/2in pieces\", \"4 bay leaves\", \"12 black peppercorns\", \"small handful cloves\", \"4 tbsp runny honey\", \"4 tbsp English mustard\"]",
+        "recipe_image": "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/traditional_honey-glazed_52289_16x9.jpg",
+        "recipe_added_by": "Morgan",
+        "recipe_servings": 10,
+        "recipe_custom_items": "[{\"ingredient\": \"/4lb 8oz unsmoked boneless gammon joint, tied\", \"original_text\": \"2kg/4lb 8oz unsmoked boneless gammon joint, tied\", \"amount_for_7\": \"1.4 kg\", \"estimated_cost_gbp\": 9.1}, {\"ingredient\": \"onions, halved\", \"original_text\": \"2 onions, halved\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.1}, {\"ingredient\": \"carrots, unpeeled, cut into 5cm/2in pieces\", \"original_text\": \"2 carrots, unpeeled, cut into 5cm/2in pieces\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 0.95}, {\"ingredient\": \"celery stalks, cut into 5cm/2in pieces\", \"original_text\": \"2 celery stalks, cut into 5cm/2in pieces\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"bay leaves\", \"original_text\": \"4 bay leaves\", \"amount_for_7\": \"3\", \"estimated_cost_gbp\": 1.0}, {\"ingredient\": \"black peppercorns\", \"original_text\": \"12 black peppercorns\", \"amount_for_7\": \"9\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"small handful cloves\", \"original_text\": \"small handful cloves\", \"amount_for_7\": \"Scaled for 7 (1x pack/to taste)\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"runny honey\", \"original_text\": \"4 tbsp runny honey\", \"amount_for_7\": \"3 tbsp\", \"estimated_cost_gbp\": 1.85}, {\"ingredient\": \"English mustard\", \"original_text\": \"4 tbsp English mustard\", \"amount_for_7\": \"3 tbsp\", \"estimated_cost_gbp\": 0.45}]"
       }
     ],
     "claims": [
