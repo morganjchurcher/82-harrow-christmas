@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:48:12.415006",
+  "updated_at": "2026-12-01T11:49:01.554682",
   "tables": {
     "users": [
       {
@@ -647,6 +647,14 @@
         "custom_amount": "",
         "custom_base_cost": null,
         "updated_at": "2026-11-25T12:27:23.838759"
+      },
+      {
+        "canonical_key": "gammon",
+        "store_tier": "butcher",
+        "custom_name": "",
+        "custom_amount": "",
+        "custom_base_cost": null,
+        "updated_at": "2026-12-01T11:49:01.549430"
       }
     ],
     "settings": [
