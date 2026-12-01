@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:36:48.421969",
+  "updated_at": "2026-12-01T11:37:41.915903",
   "tables": {
     "users": [
       {
@@ -278,6 +278,26 @@
         "recipe_added_by": "Morgan",
         "recipe_servings": 9,
         "recipe_custom_items": "[{\"ingredient\": \"small red cabbage\", \"original_text\": \"1 small red cabbage\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.4}, {\"ingredient\": \"( \\u00bcpt) white wine vinegar\", \"original_text\": \"150ml (\\u00bcpt) white wine vinegar\", \"amount_for_7\": \"115 ml\", \"estimated_cost_gbp\": 2.75}, {\"ingredient\": \"(9oz) caster sugar\", \"original_text\": \"250g (9oz) caster sugar\", \"amount_for_7\": \"195 g\", \"estimated_cost_gbp\": 1.15}, {\"ingredient\": \"(1 \\u00beoz) currants\", \"original_text\": \"50g (1\\u00beoz) currants\", \"amount_for_7\": \"40 g\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"apple, peeled and coarsely grated\", \"original_text\": \"1 apple, peeled and coarsely grated\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"small cinnamon stick\", \"original_text\": \"1 small cinnamon stick\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"( \\u00bcpt) water\", \"original_text\": \"150ml (\\u00bcpt) water\", \"amount_for_7\": \"115 ml\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Salt and freshly ground black pepper\", \"original_text\": \"Salt and freshly ground black pepper\", \"amount_for_7\": \"Scaled for 7 (1x pack/to taste)\", \"estimated_cost_gbp\": 1.5}]"
+      },
+      {
+        "id": 10,
+        "title": "Yorkshire Puddings",
+        "category": "Sides & Trimmings",
+        "notes": "",
+        "max_claims": 1,
+        "sort_order": 9,
+        "created_by": 1,
+        "created_at": "2026-12-01T11:37:41.907169",
+        "recipe_url": "",
+        "recipe_title": "",
+        "recipe_description": "",
+        "recipe_prep_time": "",
+        "recipe_cook_time": "",
+        "recipe_ingredients": "[]",
+        "recipe_image": "",
+        "recipe_added_by": "",
+        "recipe_servings": 4,
+        "recipe_custom_items": "[]"
       }
     ],
     "claims": [
