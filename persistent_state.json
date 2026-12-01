@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:49:01.554682",
+  "updated_at": "2026-12-01T11:50:43.974682",
   "tables": {
     "users": [
       {
@@ -335,6 +335,26 @@
         "recipe_added_by": "Morgan",
         "recipe_servings": 10,
         "recipe_custom_items": "[{\"ingredient\": \"/4lb 8oz unsmoked boneless gammon joint, tied\", \"original_text\": \"2kg/4lb 8oz unsmoked boneless gammon joint, tied\", \"amount_for_7\": \"1.4 kg\", \"estimated_cost_gbp\": 9.1}, {\"ingredient\": \"onions, halved\", \"original_text\": \"2 onions, halved\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.1}, {\"ingredient\": \"carrots, unpeeled, cut into 5cm/2in pieces\", \"original_text\": \"2 carrots, unpeeled, cut into 5cm/2in pieces\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 0.95}, {\"ingredient\": \"celery stalks, cut into 5cm/2in pieces\", \"original_text\": \"2 celery stalks, cut into 5cm/2in pieces\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"bay leaves\", \"original_text\": \"4 bay leaves\", \"amount_for_7\": \"3\", \"estimated_cost_gbp\": 1.0}, {\"ingredient\": \"black peppercorns\", \"original_text\": \"12 black peppercorns\", \"amount_for_7\": \"9\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"small handful cloves\", \"original_text\": \"small handful cloves\", \"amount_for_7\": \"Scaled for 7 (1x pack/to taste)\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"runny honey\", \"original_text\": \"4 tbsp runny honey\", \"amount_for_7\": \"3 tbsp\", \"estimated_cost_gbp\": 1.85}, {\"ingredient\": \"English mustard\", \"original_text\": \"4 tbsp English mustard\", \"amount_for_7\": \"3 tbsp\", \"estimated_cost_gbp\": 0.45}]"
+      },
+      {
+        "id": 12,
+        "title": "Washing up",
+        "category": "Cleanup & Kitchen Roles",
+        "notes": "",
+        "max_claims": 7,
+        "sort_order": 11,
+        "created_by": 1,
+        "created_at": "2026-12-01T11:50:43.967413",
+        "recipe_url": "",
+        "recipe_title": "",
+        "recipe_description": "",
+        "recipe_prep_time": "",
+        "recipe_cook_time": "",
+        "recipe_ingredients": "[]",
+        "recipe_image": "",
+        "recipe_added_by": "",
+        "recipe_servings": 4,
+        "recipe_custom_items": "[]"
       }
     ],
     "claims": [
