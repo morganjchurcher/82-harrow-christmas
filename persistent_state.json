@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T11:44:14.614129",
+  "updated_at": "2026-12-01T11:44:27.578089",
   "tables": {
     "users": [
       {
@@ -389,6 +389,14 @@
         "note": "",
         "status": "claimed",
         "claimed_at": "2026-12-01T11:44:09.155138"
+      },
+      {
+        "id": 11,
+        "dish_id": 10,
+        "user_id": 4,
+        "note": "",
+        "status": "claimed",
+        "claimed_at": "2026-12-01T11:44:27.570497"
       }
     ],
     "meat_votes": [
