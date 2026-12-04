@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-04T07:10:59.601157",
+  "updated_at": "2026-12-04T07:11:31.679833",
   "tables": {
     "users": [
       {
@@ -325,16 +325,16 @@
         "sort_order": 10,
         "created_by": 1,
         "created_at": "2026-12-01T11:46:13.768158",
-        "recipe_url": "",
-        "recipe_title": "",
-        "recipe_description": "",
-        "recipe_prep_time": "",
-        "recipe_cook_time": "",
-        "recipe_ingredients": "[]",
-        "recipe_image": "",
-        "recipe_added_by": "",
-        "recipe_servings": 4,
-        "recipe_custom_items": "[]"
+        "recipe_url": "https://weeklytable.theclubb.co/recipe/guinness-and-honey-glazed-gammon",
+        "recipe_title": "Guinness and Honey Glazed Gammon",
+        "recipe_description": "This is a proper Christmas centrepiece. Tender, juicy gammon, gently poached with cider, orange and festive spices, then roasted with layers of a rich Guinness and honey glaze until the outside is dark, sticky and caramelised.",
+        "recipe_prep_time": "30 mins",
+        "recipe_cook_time": "215 mins",
+        "recipe_ingredients": "[\"3 kg Unsmoked gammon joint\", \"1 l Dry apple cider\", \"Cold water\", \"2 Onion\", \"2 Carrot\", \"2 stick Celery\", \"1 Orange\", \"1 head Garlic\", \"3 Bay leaf\", \"1 tbsp Black peppercorns\", \"2 Star anise\", \"1 stick Cinnamon\", \"5 Cloves\", \"25\\u201335 Cloves\", \"250 ml Guinness\", \"120 g Runny honey\", \"50 g Dark brown sugar\", \"2 tbsp Wholegrain mustard\", \"2 tbsp Cider vinegar\", \"1 orange Orange zest\"]",
+        "recipe_image": "https://clipara.b-cdn.net/clubb-images/c33a2278-4492-45cf-9271-4a15a65e5bc5.png?aspect_ratio=1:1&width=1200",
+        "recipe_added_by": "Storey",
+        "recipe_servings": 8,
+        "recipe_custom_items": "[{\"ingredient\": \"Unsmoked gammon joint\", \"original_text\": \"3 kg Unsmoked gammon joint\", \"amount_for_7\": \"2.62 kg\", \"estimated_cost_gbp\": 17.06}, {\"ingredient\": \"Dry apple cider\", \"original_text\": \"1 l Dry apple cider\", \"amount_for_7\": \"0.88 L\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Cold water\", \"original_text\": \"Cold water\", \"amount_for_7\": \"Scaled for 7 (1x pack/to taste)\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Onion\", \"original_text\": \"2 Onion\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.1}, {\"ingredient\": \"Carrot\", \"original_text\": \"2 Carrot\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 0.95}, {\"ingredient\": \"stick Celery\", \"original_text\": \"2 stick Celery\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Orange\", \"original_text\": \"1 Orange\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"head Garlic\", \"original_text\": \"1 head Garlic\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 0.75}, {\"ingredient\": \"Bay leaf\", \"original_text\": \"3 Bay leaf\", \"amount_for_7\": \"3\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Black peppercorns\", \"original_text\": \"1 tbsp Black peppercorns\", \"amount_for_7\": \"1 tbsp\", \"estimated_cost_gbp\": 0.45}, {\"ingredient\": \"Star anise\", \"original_text\": \"2 Star anise\", \"amount_for_7\": \"2\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"stick Cinnamon\", \"original_text\": \"1 stick Cinnamon\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"5 Cloves\", \"original_text\": \"5 Cloves\", \"amount_for_7\": \"5 cloves\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"25\\u201335 Cloves\", \"original_text\": \"25\\u201335 Cloves\", \"amount_for_7\": \"27 cloves\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Guinness\", \"original_text\": \"250 ml Guinness\", \"amount_for_7\": \"220 ml\", \"estimated_cost_gbp\": 1.5}, {\"ingredient\": \"Runny honey\", \"original_text\": \"120 g Runny honey\", \"amount_for_7\": \"105 g\", \"estimated_cost_gbp\": 1.15}, {\"ingredient\": \"Dark brown sugar\", \"original_text\": \"50 g Dark brown sugar\", \"amount_for_7\": \"45 g\", \"estimated_cost_gbp\": 1.15}, {\"ingredient\": \"Wholegrain mustard\", \"original_text\": \"2 tbsp Wholegrain mustard\", \"amount_for_7\": \"2 tbsp\", \"estimated_cost_gbp\": 0.45}, {\"ingredient\": \"Cider vinegar\", \"original_text\": \"2 tbsp Cider vinegar\", \"amount_for_7\": \"2 tbsp\", \"estimated_cost_gbp\": 0.45}, {\"ingredient\": \"orange Orange zest\", \"original_text\": \"1 orange Orange zest\", \"amount_for_7\": \"1\", \"estimated_cost_gbp\": 1.5}]"
       },
       {
         "id": 12,
